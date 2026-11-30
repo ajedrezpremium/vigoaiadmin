@@ -239,6 +239,25 @@ Lote C/D: los 8 primeros del segmento C más A Illa de Arousa y Meis (segmento D
 
 **10/10 `delivered`** (verificado en Resend el mismo día). Cupo del día consumido: 10/10. Toque 2 (teléfono) desplazado al **lunes 30/11** por la pausa del 24–27/11; hoja: `LLAMADAS_PONTEVEDRA_PENDIENTES.md`.
 
+### 15.2e Envío del 30/11/2026 (día 6) — Galicia >20.000
+
+Primer contacto con la plantilla neutra en gallego y enlace `/campana`. 3 ciudades (Ourense, Santiago, Lugo) + 7 de A Coruña.
+
+| Concello | Destinatario | Resend | Estado |
+|---|---|---|---|
+| Ourense | alcaldia@ourense.gal | 01a22bcf-cdfe | delivered |
+| Santiago de Compostela | informacion@santiagodecompostela.gal | 01a22bcf-d355 | delivered |
+| Lugo | alcaldia@lugo.gal | 01a22bcf-d898 | delivered |
+| A Coruña | alcaldia@coruna.gal | 01a22bcf-dddb | delivered |
+| Ferrol | web@ferrol.es | 01a22bcf-e30c | delivered |
+| Narón | naron@naron.gal | 01a22bcf-e842 | delivered |
+| Oleiros | alcaldia@oleiros.org | 01a22bcf-ed89 | delivered |
+| Arteixo | correo@arteixo.org | 01a22bcf-f2d1 | delivered |
+| Ames | atencioncidada@concellodeames.gal | 01a22bcf-f869 | delivered |
+| Carballo | infocarballo@carballo.gal | 01a22bcf-fdc3 | delivered |
+
+**10/10 `delivered`** (verificado en Resend el mismo día). Cupo del día consumido: 10/10. Toque 2 (teléfono) el **3/12**; hoja: `LLAMADAS_2026-12-03.md`.
+
 ### 15.4 Herramienta de envío por lote
 
 `scripts/send-batch.mjs` envía hasta 10 correos desde un JSON y se detiene si el lote los supera.
