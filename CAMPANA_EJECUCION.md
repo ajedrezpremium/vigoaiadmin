@@ -258,6 +258,10 @@ Primer contacto con la plantilla neutra en gallego y enlace `/campana`. 3 ciudad
 
 **10/10 `delivered`** (verificado en Resend el mismo día). Cupo del día consumido: 10/10. Toque 2 (teléfono) el **3/12**; hoja: `LLAMADAS_2026-12-03.md`.
 
+### 15.3 Respuestas recibidas
+
+- **Santiago de Compostela** (30/11/2026, 11:05): el Concello remitió el correo a la Oficina de Transformación Digital (`otd@santiagodecompostela.gal`). Siguiente paso: contactar a la OTD para ofrecer una demostración de 30 minutos. Pipeline actualizado a `lead` con acción "Contactar a la OTD".
+
 ### 15.4 Herramienta de envío por lote
 
 `scripts/send-batch.mjs` envía hasta 10 correos desde un JSON y se detiene si el lote los supera.

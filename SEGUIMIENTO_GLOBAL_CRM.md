@@ -1,6 +1,6 @@
 # Seguimiento global · CHESS AI AGENCY + IA Administración Local
 
-**Generado:** 2026-11-30 09:37 · **Fuente:** Supabase del CRM (`okdeqt…`) · **Vista:** `crm.html`
+**Generado:** 2026-11-30 10:10 · **Fuente:** Supabase del CRM (`okdeqt…`) · **Vista:** `crm.html`
 
 ## 1. Portfolio de proyectos (28)
 
