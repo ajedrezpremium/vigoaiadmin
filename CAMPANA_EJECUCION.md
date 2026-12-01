@@ -261,6 +261,7 @@ Primer contacto con la plantilla neutra en gallego y enlace `/campana`. 3 ciudad
 ### 15.3 Respuestas recibidas
 
 - **Santiago de Compostela** (30/11/2026, 11:05): el Concello remitió el correo a la Oficina de Transformación Digital (`otd@santiagodecompostela.gal`). Siguiente paso: contactar a la OTD para ofrecer una demostración de 30 minutos. Pipeline actualizado a `lead` con acción "Contactar a la OTD".
+- **AMTEGA — Xunta de Galicia** (30/11/2026, 16:49): el Centro de Atención ao Cidadán 012 (`012@xunta.gal`) remitió la propuesta enviada el 20/11 a la unidad administrativa correspondiente (art. 10 Decreto 129/2016). Acuse, no rechazo. Pendiente: seguir el traslado y solicitar contacto directo con la Oficina de Inteligencia Artificial / AMTEGA.
 
 ### 15.4 Herramienta de envío por lote
 
