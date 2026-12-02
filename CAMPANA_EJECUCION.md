@@ -258,6 +258,17 @@ Primer contacto con la plantilla neutra en gallego y enlace `/campana`. 3 ciudad
 
 **10/10 `delivered`** (verificado en Resend el mismo día). Cupo del día consumido: 10/10. Toque 2 (teléfono) el **3/12**; hoja: `LLAMADAS_2026-12-03.md`.
 
+### 15.2f Envío del 02/12/2026 (día 4) — Extensión 10–20k de Galicia
+
+| Concello | Destinatario | Resend | Estado |
+|---|---|---|---|
+| O Carballiño | concello@carballino.gal | 01a2364d-7111 | delivered |
+| Verín | notificacions@verin.gal | 01a2364d-764e | delivered |
+| O Barco de Valdeorras | aldebarco@concellodobarco.org | 01a2364d-7b88 | delivered |
+| Barbadás | concello@barbadas.es | 01a2364d-80bd | delivered |
+
+**4/4 `delivered`** (verificado en Resend el mismo día).
+
 ### 15.3 Respuestas recibidas
 
 - **Santiago de Compostela** (30/11/2026, 11:05): el Concello remitió el correo a la Oficina de Transformación Digital (`otd@santiagodecompostela.gal`). Siguiente paso: contactar a la OTD para ofrecer una demostración de 30 minutos. Pipeline actualizado a `lead` con acción "Contactar a la OTD".

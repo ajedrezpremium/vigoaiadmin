@@ -1,6 +1,6 @@
 # Seguimiento global · CHESS AI AGENCY + IA Administración Local
 
-**Generado:** 2026-11-30 10:10 · **Fuente:** Supabase del CRM (`okdeqt…`) · **Vista:** `crm.html`
+**Generado:** 2026-12-02 10:30 · **Fuente:** Supabase del CRM (`okdeqt…`) · **Vista:** `crm.html`
 
 ## 1. Portfolio de proyectos (28)
 
@@ -80,8 +80,8 @@
 | pendiente | 34 |
 
 **Próximas 5:**
-- 2026-11-30 · llamada · Llamadas lote 23/11 · 10
-- 2026-12-01 · envio · Galicia · 3 correos
-- 2026-12-01 · llamada · Llamadas lote 18/11 · 10
 - 2026-12-02 · envio · Extensión 10–20k · 4 correos
 - 2026-12-02 · llamada · Llamadas lote 19/11 · 10
+- 2026-12-03 · llamada · Llamadas lote 30/11 · 10
+- 2026-12-04 · llamada · Llamadas Culleredo, Ribeira, Cambre · 3
+- 2026-12-09 · envio · ES-1 · 3 correos
