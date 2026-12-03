@@ -12,9 +12,7 @@
 import { readFileSync, writeFileSync } from "node:fs";
 
 const args = process.argv.slice(2);
-const to = args[args.indexOf("--to") + 1] || "+34607869278";
-const concello = args[args.indexOf("--concello") + 1] || "O Barco de Valdeorras";
-const out = args[args.indexOf("--out") + 1] || "tmp/agent-call-outbound.json";
+const arg = (name, fallback) => { const i = args.indexOf(`--${name}`); return i >= 0 && args[i + 1] ? args[i + 1] : fallback; };
 
 function loadEnv(file = ".env.local") {
   const out = {};
@@ -28,6 +26,10 @@ function loadEnv(file = ".env.local") {
   return out;
 }
 const env = loadEnv();
+const to = arg("to", "+34607869278");
+const concello = arg("concello", "O Barco de Valdeorras");
+const out = arg("out", "tmp/agent-call-outbound.json");
+const assistantIdArg = arg("assistant-id", env.VAPI_ASSISTANT_ID || "");
 const PROVIDER = env.AGENT_PHONE_PROVIDER || "vapi";
 
 const INSTRUCTIONS = [
@@ -46,27 +48,31 @@ async function main() {
       result.error = "Falta VAPI_API_KEY para el provider vapi (agente AI phone).";
       return result;
     }
-    // 1) Crear assistant con Groq como modelo/voz.
-    const asstRes = await fetch("https://ai.vapi.ai/api/assistant", {
-      method: "POST",
-      headers: { Authorization: `Bearer ${key}`, "Content-Type": "application/json" },
-      body: JSON.stringify({
-        assistant: {
+    let assistantId = assistantIdArg;
+    if (assistantId) {
+      result.assistant = { reused: true, assistantId };
+    } else {
+      const asstRes = await fetch("https://api.vapi.ai/assistant", {
+        method: "POST",
+        headers: { Authorization: `Bearer ${key}`, "Content-Type": "application/json" },
+        body: JSON.stringify({
           name: `CHESS AI Agency - ${concello}`,
-          model: { provider: "groq", model: env.GROQ_MODEL || "openai/gpt-oss-120b" },
-          voice: { provider: "vapi", voiceId: env.VAPI_VOICE_ID || "Kore" },
-          instructions: INSTRUCTIONS,
-        },
-      }),
-    });
-    const asst = await asstRes.json();
-    result.assistant = { status: asstRes.status, ...asst };
+          model: { provider: "groq", model: env.GROQ_MODEL || "openai/gpt-oss-120b", messages: [{ role: "system", content: INSTRUCTIONS }] },
+          voice: { provider: "playht", voiceId: env.VAPI_VOICE_ID || "jennifer" },
+          firstMessage: `Buenos días. Soy el agente de CHESS AI AGENCY. El lunes enviamos un correo a propósito de una demostración de inteligencia artificial para la administración local. ¿Con quién podría hablar del área de administración electrónica o de atención a la ciudadanía?`,
+        }),
+      });
+      const asst = await asstRes.json();
+      result.assistant = { status: asstRes.status, ...asst };
+      assistantId = asst?.id || asst?.assistantId;
+    }
 
-    // 2) Crear llamada outbound al concello.
-    const callRes = await fetch("https://ai.vapi.ai/api/call", {
+    const callBody = { assistantId, customer: { number: to }, name: `Campaña ${concello}` };
+    if (env.VAPI_PHONE_NUMBER_ID) callBody.phoneNumberId = env.VAPI_PHONE_NUMBER_ID;
+    const callRes = await fetch("https://api.vapi.ai/call", {
       method: "POST",
       headers: { Authorization: `Bearer ${key}`, "Content-Type": "application/json" },
-      body: JSON.stringify({ assistantId: asst?.assistantId, customer: { number: to }, name: concello }),
+      body: JSON.stringify(callBody),
     });
     const call = await callRes.json();
     result.llamada = { status: callRes.status, ...call };
