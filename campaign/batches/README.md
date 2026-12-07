@@ -44,7 +44,7 @@ Ejemplo: `node --experimental-strip-types scripts/send-batch.mjs --file campaign
 | `2026-12-01.json` | 01/12/2026 | Culleredo, Ribeira y Cambre (G20) | Preparado y simulado, 3/10 del cupo |
 | `2026-12-02.json` | 02/12/2026 | Extensión 10–20k de Ourense | Preparado y simulado, 4/10 del cupo |
 | `2026-12-09.json` | 09/12/2026 | España >50k · ES-1 con buzón: Zaragoza, Málaga, Palma | Preparado y simulado, 3 correos (formularios aparte) |
-| `2026-12-09-followup-ext.json` | 09/12/2026 | Galicia EXT · toque 3 (día 7) lote 02/12: O Carballiño, Verín, O Barco, Barbadás | Preparado y simulado, 4 correos (combinable con ES-1, total 7/10) |
+| `2026-12-09-followup-ext.json` | 09/12/2026 | Galicia EXT · toque 3 (día 7) lote 02/12: O Carballiño, O Barco, Barbadás (Verín excluido: rebote en 02/12) | Preparado y simulado, 3 correos (combinable con ES-1, total 6/10) |
 | `2026-12-10.json` | 10/12/2026 | España >50k · ES-2 con buzón: Córdoba, L'Hospitalet, Vitoria | Preparado y simulado, 3 correos (formularios aparte) |
 | `2026-12-11.json` | 11/12/2026 | España >50k · ES-3 con buzón: Oviedo, Pamplona | Preparado y simulado, 2 correos (formularios aparte) |
 | `2027-01-11.json` | 11/01/2027 | Pequeños de Pontevedra · 10 (Cuntis, Mondariz, Moraña, Barro, As Neves, Catoira, Pontecesures, Forcarei, Oia, Pazos de Borbén) | Preparado y simulado, 10/10 del cupo |
