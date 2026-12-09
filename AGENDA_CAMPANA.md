@@ -75,7 +75,7 @@
 |---|---|---|---|---|
 | lun 07 | — | — | **Puente.** Solo revisión de rebotes y preparación de los lotes de España. | — |
 | mar 08 | — | — | **Fiesta nacional (Inmaculada).** No se envía ni se llama. | — |
-| **mié 09** | **10: España fase 1, lote ES-1** | — | Top 30 sin Vigo ni A Coruña. Lote `2026-12-09.json`. | [ ] |
+| **mié 09** | **10: España fase 1, lote ES-1** | — | Top 30 sin Vigo ni A Coruña. Lote `2026-12-09.json`. **Hecho:** 3 ES-1 + 3 followup EXT = 6/10, todos `delivered`. | [x] |
 | **jue 10** | **10: España fase 1, lote ES-2** | **4: extensión de Ourense** | La extensión se llama por la tarde. Anexo C. | [ ] |
 | **vie 11** | **10: España fase 1, lote ES-3** | — | Cierra el top 30. | [ ] |
 | sáb 12 | — | — | Descanso. | — |

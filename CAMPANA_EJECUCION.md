@@ -263,11 +263,26 @@ Primer contacto con la plantilla neutra en gallego y enlace `/campana`. 3 ciudad
 | Concello | Destinatario | Resend | Estado |
 |---|---|---|---|
 | O Carballiño | concello@carballino.gal | 01a2364d-7111 | delivered |
-| Verín | notificacions@verin.gal | 01a2364d-764e | delivered |
-| O Barco de Valdeorras | aldebarco@concellodobarco.org | 01a2364d-7b88 | delivered |
+| Verín | notificacions@verin.gal | 01a2364d-764e | **bounced** (verificado el 07/12: buzón de registro, sin alternativa) |
+| O Barco de Valdeorras | alcaldebarco@concellodobarco.org | 01a2364d-7b88 | delivered |
 | Barbadás | concello@barbadas.es | 01a2364d-80bd | delivered |
 
-**4/4 `delivered`** (verificado en Resend el mismo día).
+**3/4 `delivered`, 1 `bounced`** (Verín: excluido del 2º correo; pendiente canal alternativo).
+
+### 15.2g Envío del 09/12/2026 (día 6) — España >50k F1 + 2º correo EXT
+
+Lote ES-1 (primer contacto, `--kind first`) + followup toque 3 del lote 02/12 (`--kind followup`). Total **6/10** del cupo diario.
+
+| Municipio | Destinatario | Tipo | Resend | Estado |
+|---|---|---|---|---|
+| Zaragoza | alcaldesa@zaragoza.es | first | 01a25a21-4fbc | delivered |
+| Málaga | info@malaga.eu | first | 01a25a21-5504 | delivered |
+| Palma de Mallorca | ajuntament@palma.es | first | 01a25a21-5a40 | delivered |
+| O Carballiño | concello@carballino.gal | followup | 01a25a21-81d2 | delivered |
+| O Barco de Valdeorras | alcaldebarco@concellodobarco.org | followup | 01a25a21-871d | delivered |
+| Barbadás | concello@barbadas.es | followup | 01a25a21-8c8d | delivered |
+
+**6/6 `delivered`** (verificado en Resend el mismo día). Verín no entra (rebote del 02/12).
 
 ### 15.3 Respuestas recibidas
 
