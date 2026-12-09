@@ -12,11 +12,11 @@ Correos (Resend, confirmar antes): Zaragoza, Málaga, Palma — `campaign/batche
 
 | Hecho | Municipio | URL formulario | Tipo | Nota |
 |---|---|---|---|---|
-| [ ] | Valencia | https://www.valencia.es/cas/atencion-ciudadana/consultas-y-solicitudes-de-informacion | Consultas y solicitudes de información | |
-| [ ] | Sevilla | https://www.sevilla.org/ayuntamiento/el-ayuntamiento/el-alcalde/contacte-con-el-alcalde | Contacte con el alcalde | |
-| [ ] | Murcia | https://web.murcia.es/contacta | Contacto | |
-| [ ] | Las Palmas de GC | https://www.laspalmasgc.es/es/otras-secciones/contacto/buzon-alcaldia/ | Buzón de alcaldía | |
-| [ ] | Alicante | https://www.alicante.es/es/formularios/formulario-avisos-incidencias-y-solicitud-informacion | Solicitud de información | Nombre contiene "avisos/incidencias"; usar solo si permite solicitud de información/propuesta; si no, buscar contacto alternativo. |
+| [x] | Valencia | https://www.valencia.es/cas/atencion-ciudadana/consultas-y-solicitudes-de-informacion | Consultas y solicitudes de información | ✅ enviado 09/12 |
+| [ ] | Sevilla | https://www.sevilla.org/ayuntamiento/el-ayuntamiento/el-alcalde/contacte-con-el-alcalde | Contacte con el alcalde | ⏳ rellenado: falta DNI/NIE, dirección, CP y reCAPTCHA |
+| [ ] | Murcia | https://web.murcia.es/informacion/solicitud-de-informacion-en-linea | Solicitud de información | ⏳ rellenado: falta captcha de imagen (URL original /contacta redirige a directorio) |
+| [ ] | Las Palmas de GC | https://www.laspalmasgc.es/es/otras-secciones/contacto/buzon-alcaldia/ | Buzón de alcaldía | ⏳ rellenado: falta reCAPTCHA |
+| [x] | Alicante | https://www.alicante.es/es/formularios/formulario-avisos-incidencias-y-solicitud-informacion | Solicitud de información | ✅ enviado 09/12 |
 
 **Teléfono primero ES-1 (congelado):** Madrid, Barcelona.
 

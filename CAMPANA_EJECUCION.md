@@ -284,6 +284,20 @@ Lote ES-1 (primer contacto, `--kind first`) + followup toque 3 del lote 02/12 (`
 
 **6/6 `delivered`** (verificado en Resend el mismo día). Verín no entra (rebote del 02/12).
 
+### 15.2h Formularios ES-1 (09/12/2026) — España >50k
+
+Envío manual por navegador con la plantilla de `PLANTILLA_FORMULARIO_ESPANA.md`. Dos enviados, tres rellenados a la espera de validación humana (captcha / DNI).
+
+| Municipio | Estado | Detalle |
+|---|---|---|
+| Valencia | ✅ **Enviado** | "Consulta procesada correctamente — Gracias por su colaboración" |
+| Alicante | ✅ **Enviado** | "Su envío se ha realizado correctamente" (tipo: solicitud de información, respuesta vía email) |
+| Sevilla | ⏳ Rellenado | Falta DNI/NIE, dirección, código postal y reCAPTCHA → completar a mano |
+| Murcia | ⏳ Rellenado | Falta captcha de imagen → completar a mano |
+| Las Palmas de GC | ⏳ Rellenado | Falta reCAPTCHA "No soy un robot" → completar a mano |
+
+Total ES-1: **2 formularios enviados + 3 correos `delivered` = 5 de 10 contactos del lote**.
+
 ### 15.3 Respuestas recibidas
 
 - **Santiago de Compostela** (30/11/2026, 11:05): el Concello remitió el correo a la Oficina de Transformación Digital (`otd@santiagodecompostela.gal`). Siguiente paso: contactar a la OTD para ofrecer una demostración de 30 minutos. Pipeline actualizado a `lead` con acción "Contactar a la OTD".
